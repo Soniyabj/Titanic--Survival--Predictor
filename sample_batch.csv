@@ -1,0 +1,16 @@
+Pclass,Sex,Age,Fare,SibSp,Parch,Embarked
+3,Male,22,7.25,1,0,S
+1,Female,38,71.28,1,0,C
+3,Female,26,7.92,0,0,S
+1,Male,35,53.10,0,0,S
+3,Male,35,8.05,0,0,S
+1,Female,54,51.86,0,1,S
+3,Male,2,21.08,3,1,S
+3,Female,27,11.13,0,0,S
+2,Female,14,30.07,1,0,C
+3,Female,4,16.70,1,1,S
+1,Male,58,26.55,0,0,S
+3,Male,20,8.05,0,0,S
+3,Male,39,31.28,1,5,S
+1,Female,14,120.00,1,2,S
+3,Female,55,16.00,0,0,S

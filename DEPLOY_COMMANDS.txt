@@ -1,0 +1,28 @@
+# Quick Deployment Commands
+
+## 1. Initialize Git (Run once)
+git init
+git add .
+git commit -m "Initial commit: Titanic Survival Predictor"
+
+## 2. Create GitHub Repo
+# Go to github.com and create new repository named: titanic-survival-predictor
+
+## 3. Push to GitHub (Replace YOUR_USERNAME)
+git remote add origin https://github.com/YOUR_USERNAME/titanic-survival-predictor.git
+git branch -M main
+git push -u origin main
+
+## 4. Deploy to Streamlit Cloud
+# Go to: https://share.streamlit.io
+# Click "New app"
+# Select your repo and set main file to: app_professional.py
+# Click "Deploy"
+
+## Update App Later
+git add .
+git commit -m "Update app"
+git push
+
+## Your app will be live at:
+# https://your-app-name.streamlit.app
